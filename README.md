@@ -12,8 +12,10 @@ A simple, responsive stopwatch web application built with React.
 - React
 - JavaScript (ES6+)
 - CSS
-- 
+  
 Built by Adetoro Babatunde.
+
+**Clone the repository:**
 🔗 Live site:https://react-stopwatch-app-nine.vercel.app/ 📦
 Repository:https://react-stopwatch-app-nine.vercel.app/
 
