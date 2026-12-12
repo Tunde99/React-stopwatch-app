@@ -1,0 +1,156 @@
+.stopwatch-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 32px 16px;
+  background-color: #16843b;
+  color: #143322;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.stopwatch-card {
+  width: min(100%, 440px);
+  box-sizing: border-box;
+  padding: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 24px;
+  background-color: #f8fff9;
+  box-shadow: 0 24px 60px rgba(4, 49, 21, 0.24);
+  text-align: center;
+}
+
+.stopwatch-eyebrow {
+  margin: 0 0 8px;
+  color: #4d8a61;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.stopwatch-title {
+  margin: 0;
+  color: #163d25;
+  font-size: clamp(2rem, 7vw, 2.6rem);
+  letter-spacing: -0.05em;
+}
+
+.stopwatch-display {
+  margin: 30px 0;
+  color: #155b2c;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(3rem, 12vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.stopwatch-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.stopwatch-button {
+  min-width: 92px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease, opacity 150ms ease;
+}
+
+.stopwatch-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.stopwatch-button:focus-visible {
+  outline: 3px solid #f4bd4f;
+  outline-offset: 3px;
+}
+
+.stopwatch-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.stopwatch-button-primary {
+  background-color: #16783a;
+  color: #fff;
+}
+
+.stopwatch-button-primary:hover:not(:disabled) {
+  background-color: #105e2d;
+}
+
+.stopwatch-button-primary.is-running {
+  background-color: #bb473d;
+}
+
+.stopwatch-button-secondary {
+  background-color: #e4f1e7;
+  color: #245435;
+}
+
+.stopwatch-button-secondary:hover:not(:disabled) {
+  background-color: #d2e8d8;
+}
+
+.stopwatch-laps {
+  margin-top: 32px;
+  text-align: left;
+}
+
+.stopwatch-laps-title {
+  margin: 0 0 12px;
+  color: #27573a;
+  font-size: 0.95rem;
+}
+
+.stopwatch-empty {
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid #e0eee3;
+  color: #718879;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.stopwatch-lap-list {
+  max-height: 190px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.stopwatch-lap {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 4px;
+  border-top: 1px solid #e0eee3;
+  color: #315d40;
+  font-size: 0.92rem;
+}
+
+.stopwatch-lap-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+@media (max-width: 420px) {
+  .stopwatch-card {
+    padding: 28px 20px;
+  }
+
+  .stopwatch-controls {
+    flex-wrap: wrap;
+  }
+
+  .stopwatch-button {
+    flex: 1;
+  }
+}
